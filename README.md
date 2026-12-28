@@ -7,6 +7,10 @@ English words A1 to C2 plus a specialist level, for Spanish speakers, grouped by
 
 ## Run
 
+Live: https://savant97.github.io/english-words-by-pos/ (GitHub Pages, https, so the mic works on phones too).
+
+Locally:
+
 ```bash
 python -m http.server 8000            # or: npx serve .
 ```
@@ -24,7 +28,7 @@ Opening `index.html` straight from disk (`file://`) may block the mic.
 The artifact is still edited on claude.ai. Before changing this copy, re-download the live
 version and diff, so neither side loses edits.
 
-## Keep private
+## Word sources
 
-The page draws on third-party word lists (see the version notes at the top of `index.html`).
-Check their licences before making this repo or a site from it public.
+The page draws on third-party word lists; the version notes at the top of `index.html` name them.
+Their licences have not been checked.
